@@ -37,12 +37,12 @@ This module provides meta-heuristic optimization algorithms to automate the cott
 * **GA & NSGA-II**: Implements single and multi-objective evolutionary strategies to select the optimal combination of raw cotton bales from warehouse inventory.
 * **PSO-GSO**: Combines particle swarm dynamics with glowworm swarm visibility behaviors to bypass local optima in non-linear constraints.
 
-### 2️⃣ Inversion of Spinning Process Parameters (Inversion of spinning process parameters)
+### 2️⃣ Inversion of Spinning Process Parameters
 Reverses the manufacturing pipeline by taking desired yarn properties and inferring the structural spinning process parameters (e.g., draft ratios, spindle speeds, traveler weights).
 * **CNN-LSTM-IGA**: Employs Convolutional Neural Networks for spatial spatial pattern identification from fiber arrays, combined with LSTMs for consecutive drafting zone tracking. The entire pipeline is fine-tuned via an Improved Genetic Algorithm (IGA).
 * **Multi-output Architectures**: Solves complex engineering trade-offs by simultaneously predicting multiple system variables.
 
-### 3️⃣ Yarn Quality Prediction (Yarn quality prediction)
+### 3️⃣ Yarn Quality Prediction
 Predicts critical mechanical and physical properties of the spun yarn (such as breaking tenacity, evenness CV%, and hairiness) based on raw material inputs and mechanical status data.
 * **MKL-SVR**: Utilizes Multi-Kernel Support Vector Regression to map highly non-linear, heterogeneous fiber properties into higher-dimensional spaces for high-accuracy regression.
 * **Visualization Tools**: Includes native spider_plot.m functions to produce qualitative radar charts comparing predicted properties against experimental baselines.
