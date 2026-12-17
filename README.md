@@ -77,7 +77,7 @@ Predicts key mechanical and physical yarn metrics (e.g., breaking tenacity, even
 
 Contributions that improve model robustness, add new optimization strategies, or expand benchmark datasets are welcome. Feel free to open an issue or submit a pull request.
 
-```
+---
 
 ## 📄 License
 
