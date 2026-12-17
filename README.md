@@ -73,19 +73,10 @@ Predicts key mechanical and physical yarn metrics (e.g., breaking tenacity, even
 
 ---
 
-## 🤝 Contributing & Citation
+## 🤝 Contributing
 
 Contributions that improve model robustness, add new optimization strategies, or expand benchmark datasets are welcome. Feel free to open an issue or submit a pull request.
 
-If you find this repository helpful in your research, please consider citing it:
-
-```bibtex
-@misc{matlab_data_model,
-  title  = {MATLAB-Data-Model: Optimization and Deep Learning Models for Textile Spinning},
-  author = {Your Name},
-  year   = {2026},
-  url    = {https://github.com/msd168abc/MATLAB-Data-Model}
-}
 ```
 
 ## 📄 License
